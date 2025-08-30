@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+nav {
+  background-color: red;
+  color: burlywood;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  flex-wrap: wrap;
+}
+
+#house {
+  font-size: 30px;
+}
+
+ul {
+  display: flex;
+  margin-top: 10px;
+}
+
+li {
+  list-style: none;
+  padding: 0 10px;
+}
+
+a {
+  color: burlywood;
+  text-decoration: none;
+}
+
+button {
+  padding: 10px;
+  border-radius: 8px;
+  background-color: burlywood;
+  color: brown;
+  border: none;
+}
+
+#bg-img {
+  background: url(./images/img3.svg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 450px;
+  position: relative;
+}
+
+#bg-text {
+  position: absolute;
+  top: 0;
+  margin: 200px;
+  color: white;
+  line-height: 50px;
+}
+
+#bg-text h1 {
+  font-size: 50px;
+}
+
+#sec {
+  display: flex;
+  margin: 20px;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+
+#my-pic {
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+}
+
+#about {
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  width: 400px;
+  height: 400px;
+  padding: 20px;
+}
+
+footer {
+  background-color: brown;
+}
+
+footer img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+#foot1 {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+#foot1 a {
+  padding-top: 20px;
+}
+
+#foot1 a:hover {
+  text-decoration: underline;
+}
+
+.footer-item {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.footer-item li a:hover {
+  color: white;
+}
+
+.copy {
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+#twitter {
+  color: white;
+  font-size: 40px;
+}
+
+form {
+  margin: 20px;
+  box-shadow: red 8px 5px 15px;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+.smg {
+  text-align: center;
+}
+
+textarea {
+  margin-top: 15px;
+  width: 100%;
+}
+
+input {
+  width: 100%;
+  outline: none;
+  border-radius: 4px;
+  height: 30px;
+}
+
+@media (max-width: 600px) {
+
+  /* button {
+    display: none;
+  } */
+  /* nav {
+    display: none;
+    }*/
+  a {
+    display: none;
+  }
+
+  #bg-text {
+    margin: 100px;
+  }
+
+  #bg-text h1 {
+    font-size: 30px;
+  }
+
+  #foot1 a {
+    display: flex;
+    justify-content: space-around;
+  }
+
+  #foot1 {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width:700px) {
+  nav {
+    background-color: navy;
+    color: white;
+  }
+}
+
+@media (max-width:700px) {
+  #my-pic {
+    border-radius: 0;
+    padding-bottom: 13px;
+  }
+}
